@@ -1,0 +1,36 @@
+===installation===
+installation is pretty straight forward
+whether you plan on downloading the complete <a href="https://github.com/thewxcenter/wxweb/master.zip">zip file</a> or you plan on using git to do a clone request..
+the WxWebi has been developed with php 5
+php version 5.3.3 is a minimum
+
+mySQL.. version 5.0.33 is a minimum requirement 
+
+the <a href="www.michiganwxsystem.net/dev/wxweb-master/wxweb.php">development installation</a>
+is currently utilizing mySQL5.79 and php 5.6.17<a href="http://www.michiganwxsystem.net/info.php">phpinfo</a>
+you must have the php mysqlnd and php cURL extension's installed and enabled (most hosting providers do by default)
+if you dowloaded the zip file, unzip it with an application like 7zip on your computer..
+the included wxweb.sql.tar file contains the database tables needed to run WxWeb
+open the wxweb.php file we use <a href"https://notepad-plus-plus.org/">notepad++</a>
+line 36 edit
+to reflect the full relative path
+
+<code> $fullpath = '/var/www/wxcenter/httpdocs/dev/wxweb-master/';</code>
+
+<hr/>
+line 44
+edit
+<hr/>
+ <code> $fullurl = 'http://www.michiganwxsystem.net/dev/wxweb-master/';</code>
+<hr/>
+lines 77 through 80 are your database settings..
+<code>
+$mysql['loc_database'] = '';
+
+  $mysql['loc_dbuser'] = ''
+
+  $mysql['loc_password'] = '';
+
+  $mysql['loc_host'] = '';</code>
+that is all the edits needed.. 
+  
